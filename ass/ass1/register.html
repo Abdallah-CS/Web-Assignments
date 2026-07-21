@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Customer Registration </title>
+</head>
+
+<body>
+
+    <header>
+
+        <h1> OlivaRoots Shop </h1>
+
+        <section>
+
+            <figure>
+                <img src="images/Shop_Logo.png" alt="OlivaRoots Logo" name="Logo" title="this is the logo for our shop"
+                    width="270" height="220">
+            </figure>
+
+            <nav>
+                <a href="index.html">Store</a>
+                <a href="product1.html">product1</a>
+                <a href="product2.html">product2</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="register.html">Registration</a>
+            </nav>
+
+        </section>
+
+    </header>
+
+    <br>
+    <hr>
+
+    <main>
+
+        <article>
+
+            <section>
+
+                <h2> Create Your Account </h2>
+
+                <p>
+                    Please fill out the form bellow to join the OlivaRoots community.
+
+                </p>
+
+            </section>
+
+
+            <section>
+
+                <form method="post" action="http://comp334.studentswebprojects.ritaj.ps/util/process.php">
+
+                    <fieldset>
+
+                        <legend> Personal Information </legend>
+
+                        <p>
+                            <label for="fname"> First Name: </label>
+                            <input type="text" id="fname" name="first_name" placeholder="Enter your first name"
+                                required>
+                        </p>
+
+                        <p>
+                            <label for="lname"> Last Name: </label>
+                            <input type="text" id="lname" name="last_name" placeholder="Enter your last name" required>
+                        </p>
+
+                        <p>
+                            <label for="email"> Email Address: </label>
+                            <input type="email" id="email" name="reg_email" placeholder="Enter your email" required>
+                        </p>
+
+                        <p>
+                            <label for="phone"> Phone Number: </label>
+                            <input type="tel" id="phone" name="phone" placeholder="Enetr you phone number" required>
+                        </p>
+
+                    </fieldset>
+
+                    <fieldset>
+
+                        <legend> Address Information </legend>
+
+                        <p>
+
+                            <label for="street"> Street Address: </label> <br>
+                            <textarea id="street" name="street" rows="4" cols="30"
+                                placeholder="enter the street name her..." required></textarea>
+                        </p>
+
+                        <p>
+                            <label for="city"> City: </label>
+                            <input type="text" id="city" name="city" placeholder="Enter your city name" required>
+                        </p>
+
+                        <p>
+                            <label for="pcode"> Postal Code: </label>
+                            <input type="text" id="pcode" name="pcode" placeholder="Enter the post code her" required>
+                        </p>
+
+                        <p>
+
+                            <label for="country"> Country: </label>
+                            <select id="country" name="country" required>
+
+                                <option> please select a country </option>
+                                <option> Palestine </option>
+                                <option> Jordan </option>
+                                <option> USA </option>
+                                <option> United Kingdom </option>
+
+                            </select>
+                        </p>
+
+                    </fieldset>
+
+                    <fieldset>
+
+                        <legend> Account Security </legend>
+
+                        <p>
+                            <label for="pass"> Password: </label>
+                            <input type="password" id="pass" name="pass" placeholder="Enter a Strong Password" required>
+                        </p>
+
+                        <p>
+                            <label for="confirm_pass"> Confirm Password: </label>
+                            <input type="password" id="confirm_pass" name="confirm_pass"
+                                placeholder="Retype your Password" required>
+                        </p>
+
+                    </fieldset>
+
+                    <p>
+                        <button type="submit"> Create Account </button>
+                    </p>
+
+                </form>
+
+            </section>
+
+        </article>
+
+    </main>
+
+    <br>
+    <hr>
+
+    <footer>
+
+        <section>
+
+            <p> lase updated: April 30, 2026 </p>
+            <address>
+                <strong> OlivaRoots Store </strong> <br>
+                Rakab Street <br>
+                Ramllah, Palestine <br>
+                Telephone: +972-94530333<br>
+                Email: <a href="support@OlivaRoots.gemail.com"> support@OlivaRoots.gemail.com </a>
+            </address>
+            <p> <a href="contact.html"> Contact Our Support Team </a> </p>
+
+        </section>
+
+    </footer>
+
+</body>
+
+</html>
